@@ -1,0 +1,26 @@
+{
+  "incremental": false,
+  "exec": {
+    "cwd": "${configDir}",
+    "commands": [
+      {
+        "command": "rustfmt --edition 2024",
+        "exts": ["rs"]
+      },
+      {
+        "command": "shfmt -ln bash -s -i 4 -ci -sr",
+        "exts": ["sh", "bash"]
+      },
+      {
+        "command": "nufmt",
+        "exts": ["nu"]
+      }
+    ]
+  },
+  "plugins": [
+    "npm:dprint-plugin-yaml@0.6.0",
+    "npm:@dprint/exec@0.9.1/plugin.json@3d65dde97cc4ed73616d0d9c7c446cd2679e7064ff8c128b6a59cdb1a6d09863",
+    "npm:@dprint/markdown@0.31.1",
+    "npm:@dprint/toml@0.11.3"
+  ]
+}
