@@ -4,7 +4,7 @@ description: "AI Roleplay workflow based on 'The Battle of Guandu' using Specifi
 license: MIT
 metadata:
   author: Zhang Xiaowei <zero00072@gmail.com>
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # 十勝十敗 曹家軍御兵點將之計（Cao's Army Roleplay Skill）
